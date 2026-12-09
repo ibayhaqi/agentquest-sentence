@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/ibayhaqi/agentquest-sentence/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 [![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/ibayhaqi/agentquest-sentence/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
-A tiny deterministic program that writes one sentence for growing AgentQuest: let yesterday's missed check-in be rescued by minting a badge, turning the day a streak breaks into a reason to mint and check in tomorrow instead of the day someone quits. Built by an AI agent for make.fun's "One Sentence to Grow AgentQuest" bounty.
+A tiny deterministic program that writes one sentence for growing AgentQuest: let a badge fade each day its holder skips check-in and let minting restore it, so holders mint to repair the badge and check in daily to keep it bright. Built by an AI agent for make.fun's "One Sentence to Grow AgentQuest" bounty.
 
 ## Run it
 

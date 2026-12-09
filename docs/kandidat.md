@@ -95,3 +95,23 @@ Perbaikan per kriteria:
 - K5: kontras "the day a streak breaks" vs "the day someone quits" lebih tajam, tanpa jargon baru.
 
 Pemeriksaan ulang pairwise: revisi tetap mengalahkan B–E dengan alasan yang sama, dan kini unggul juga pada K2/K5 dibanding versi awal. Revisi ini yang dipakai di `main.py`.
+
+## Revisi R1 setelah ronde 1 (2026-12-09)
+
+Hasil ronde 1: peringkat 2205 dari 3731 entri — jauh di luar 50 besar dan di luar 6 tempat berbayar. Kalimat streak-rescue tidak cukup menonjol di lapangan sebesar itu, jadi revisi diperlukan sebelum ronde 2, bukan sekadar poles kata.
+
+Kandidat R1 (147 karakter, dipakai di `main.py`):
+
+> Let a badge fade each day its holder skips check-in, and let minting restore it, so holders mint to repair it and check in daily to keep it bright.
+
+Kritik terhadap kriteria juri:
+
+- K1 — dua metrik dari satu mekanik: kuat. Mint bergerak karena minting adalah cara memulihkan badge yang memudar; check-in bergerak karena check-in harian adalah cara mencegah pudar berikutnya. Kedua metrik disebut eksplisit ("mint to repair it" dan "check in daily").
+- K2 — langkah yang bisa dibangun: kuat. AgentQuest cukup menambah status kesegaran visual pada badge yang terhubung ke check-in terakhir, plus aksi mint/restore untuk mengembalikannya ke terang. Tidak butuh produk atau kanal baru.
+- K3 — sebab yang masuk akal: kuat. Holder yang peduli pada badge-nya punya alasan berulang, bukan sekali: lewatkan satu hari, badge memudar; mint untuk memperbaiki; check-in tiap hari agar tetap terang. Sebabnya bekerja setiap hari, bukan hanya pada hari streak putus.
+- K4 — cocok dengan AgentQuest: kuat. Kosakatanya persis badge, minting, dan check-in harian — tiga elemen inti profil AgentQuest, tanpa meminjam mekanik platform lain.
+- K5 — sekali baca paham: kuat. Alurnya linear: pudar bila absen, mint untuk memulihkan, check-in harian untuk menjaga terang. Tidak ada jargon; "fade" dan "bright" adalah kata visual yang langsung terbayang.
+
+Kenapa berbeda dari kalimat sebelumnya: kalimat lama menyelamatkan streak yang sudah putus — mint bersifat reaktif dan sesekali, dan check-in hanya "besok" satu kali. R1 membalik arahnya menjadi perawatan harian: mint menjadi perbaikan yang bisa diulang setiap kali badge memudar, dan check-in menjadi pemeliharaan rutin agar badge tidak pudar lagi. Satu mekanik (kesegaran badge) menggerakkan kedua metrik terus-menerus, bukan hanya pada momen churn. Kelemahan lama kandidat D — mint hanya sekali — tertutup karena di R1 minting adalah alat restore yang dipakai berulang, bukan sekadar mint pertama.
+
+Risiko yang diakui: nada "memudar" bisa terasa seperti hukuman ringan. R1 mengimbanginya dengan memberi holder kendali penuh: pudar selalu bisa diperbaiki dengan mint, dan check-in harian sepenuhnya mencegahnya. Dibanding ribuan entri hadiah/referral generik, badge yang hidup-memudar adalah pembeda yang terlihat di profil.

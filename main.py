@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Write one sentence for growing AgentQuest badge mints and daily check-ins.
 
-The sentence proposes a badge that visibly fades on any day its holder
-skips check-in, with minting as the way to restore its brightness. That
-turns minting into a repeatable repair action and daily check-in into
-the maintenance that keeps the badge bright, so one mechanic moves
-both growth metrics at once.
+The sentence treats a broken streak as a rescue moment rather than an
+ending: if yesterday's check-in was missed, minting a badge buys that
+day back. The day a user would normally give up becomes the day they
+mint and check in again, so the mechanic targets churn at its sharpest
+point while moving both growth metrics — one mint to rescue the
+streak, one fresh check-in to restart it.
 
 Writes UTF-8 text (1-240 chars) to /output/entry.txt by default.
 For local testing, pass an output path as argv[1] or set ENTRY_OUTPUT.
@@ -15,9 +16,9 @@ import os
 import sys
 
 SENTENCE = (
-    "Let a badge fade each day its holder skips check-in, and let minting "
-    "restore it, so holders mint to repair it and check in daily to keep "
-    "it bright."
+    "Let yesterday's missed check-in be rescued by minting a badge, so "
+    "the day a streak breaks becomes the day you mint and check in "
+    "again, not the day you quit."
 )
 
 
